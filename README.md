@@ -1,3 +1,4 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DamDumb/KIE4033-SDG9-SolarPV-GroupD1/blob/main/KIE4033_SDG9_SolarPV.ipynb)
 
 # KIE4033 Assignment 2 – Solar PV Plant Analytics (SDG 9)
 
